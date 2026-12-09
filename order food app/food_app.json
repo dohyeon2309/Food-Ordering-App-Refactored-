@@ -1,127 +1,185 @@
 {
+  "next_id": {
+    "places": 4,
+    "restaurants": 7,
+    "menu_items": 28,
+    "orders": 1
+  },
   "places": [
     {
-      "id": 5,
-      "name": "Sico",
-      "kind": "Place",
+      "id": 3,
+      "name": "SM Lipa",
+      "kind": "Landmark",
       "photo": null
     }
   ],
   "restaurants": [
     {
       "id": 3,
-      "name": "Lucky Mags",
-      "place_id": 5,
+      "name": "Jollibee",
+      "place_id": 3,
+      "photo": null
+    },
+    {
+      "id": 4,
+      "name": "McDonalds",
+      "place_id": 3,
+      "photo": null
+    },
+    {
+      "id": 5,
+      "name": "Starbucks",
+      "place_id": 3,
+      "photo": null
+    },
+    {
+      "id": 6,
+      "name": "Shawarma Shack",
+      "place_id": 3,
       "photo": null
     }
   ],
   "menu_items": [
     {
-      "id": 6,
+      "id": 8,
       "restaurant_id": 3,
-      "name": "Rebisco",
-      "price": 1.0,
+      "name": "Chickenjoy Spicy Solo",
+      "price": 193.0,
+      "photo": null
+    },
+    {
+      "id": 9,
+      "restaurant_id": 3,
+      "name": "1 pc Chickenjoy Solo",
+      "price": 119.0,
+      "photo": null
+    },
+    {
+      "id": 10,
+      "restaurant_id": 3,
+      "name": "Sundae Cookies and Cream",
+      "price": 59.0,
+      "photo": null
+    },
+    {
+      "id": 11,
+      "restaurant_id": 3,
+      "name": "Jolly Yumburger",
+      "price": 59.0,
+      "photo": null
+    },
+    {
+      "id": 12,
+      "restaurant_id": 5,
+      "name": "Iced Americano",
+      "price": 180.0,
+      "photo": null
+    },
+    {
+      "id": 13,
+      "restaurant_id": 5,
+      "name": "Hot Americano",
+      "price": 150.0,
+      "photo": null
+    },
+    {
+      "id": 14,
+      "restaurant_id": 5,
+      "name": "Iced Latte",
+      "price": 200.0,
+      "photo": null
+    },
+    {
+      "id": 15,
+      "restaurant_id": 5,
+      "name": "Hot Latte",
+      "price": 180.0,
+      "photo": null
+    },
+    {
+      "id": 16,
+      "restaurant_id": 5,
+      "name": "Croissant",
+      "price": 120.0,
+      "photo": null
+    },
+    {
+      "id": 17,
+      "restaurant_id": 5,
+      "name": "Bagel",
+      "price": 100.0,
+      "photo": null
+    },
+    {
+      "id": 18,
+      "restaurant_id": 5,
+      "name": "Cookies and Cream Frappe",
+      "price": 200.0,
+      "photo": null
+    },
+    {
+      "id": 19,
+      "restaurant_id": 6,
+      "name": "Chicken Shawarma B1T1 Large",
+      "price": 104.0,
+      "photo": null
+    },
+    {
+      "id": 20,
+      "restaurant_id": 6,
+      "name": "Beef Shawarma B1T1 Large",
+      "price": 104.0,
+      "photo": null
+    },
+    {
+      "id": 21,
+      "restaurant_id": 6,
+      "name": "Beef Shawarma B1T1 Regular",
+      "price": 93.0,
+      "photo": null
+    },
+    {
+      "id": 22,
+      "restaurant_id": 6,
+      "name": "Chicken Shawarma B1T1 Regular",
+      "price": 93.0,
+      "photo": null
+    },
+    {
+      "id": 23,
+      "restaurant_id": 4,
+      "name": "1-pc. Chicken McDo Solo",
+      "price": 104.0,
+      "photo": null
+    },
+    {
+      "id": 24,
+      "restaurant_id": 4,
+      "name": "1-pc. BBQ Glazed Chicken McDo",
+      "price": 120.0,
+      "photo": null
+    },
+    {
+      "id": 25,
+      "restaurant_id": 4,
+      "name": "McSpicy Solo",
+      "price": 227.0,
+      "photo": null
+    },
+    {
+      "id": 26,
+      "restaurant_id": 4,
+      "name": "McFlurry Choco Pinipig",
+      "price": 91.0,
+      "photo": null
+    },
+    {
+      "id": 27,
+      "restaurant_id": 4,
+      "name": "Big Mac Meal",
+      "price": 269.0,
       "photo": null
     }
   ],
-  "orders": [
-    {
-      "id": 1,
-      "customer": "Test",
-      "address": "Lipa, near City Center",
-      "restaurant": "Burger Barn",
-      "subtotal": 570.0,
-      "delivery_fee": 49.0,
-      "tax": 68.4,
-      "total": 687.4,
-      "created_at": "2026-12-07 20:25:31",
-      "items": [
-        {
-          "name": "Classic Burger",
-          "price": 120.0,
-          "qty": 3
-        },
-        {
-          "name": "Fries",
-          "price": 60.0,
-          "qty": 2
-        },
-        {
-          "name": "Iced Tea",
-          "price": 45.0,
-          "qty": 2
-        }
-      ]
-    },
-    {
-      "id": 2,
-      "customer": "skibidi",
-      "address": "asd, near City Center",
-      "restaurant": "Burger Barn",
-      "subtotal": 300.0,
-      "delivery_fee": 49.0,
-      "tax": 36.0,
-      "total": 385.0,
-      "created_at": "2026-12-08 00:19:45",
-      "items": [
-        {
-          "name": "Classic Burger",
-          "price": 120.0,
-          "qty": 1
-        },
-        {
-          "name": "Fries",
-          "price": 60.0,
-          "qty": 3
-        }
-      ]
-    },
-    {
-      "id": 3,
-      "customer": "hyeon",
-      "address": "asdasd, near Clock Tower",
-      "restaurant": "Burger Barn",
-      "subtotal": 165.0,
-      "delivery_fee": 49.0,
-      "tax": 19.8,
-      "total": 233.8,
-      "created_at": "2026-12-08 00:20:36",
-      "items": [
-        {
-          "name": "Classic Burger",
-          "price": 120.0,
-          "qty": 1
-        },
-        {
-          "name": "Iced Tea",
-          "price": 45.0,
-          "qty": 1
-        }
-      ]
-    },
-    {
-      "id": 4,
-      "customer": "alex",
-      "address": "sico sico, near Sico",
-      "restaurant": "Lucky Mags",
-      "subtotal": 1.0,
-      "delivery_fee": 49.0,
-      "tax": 0.12,
-      "total": 50.12,
-      "created_at": "2026-12-08 21:25:35",
-      "items": [
-        {
-          "name": "Rebisco",
-          "price": 1.0,
-          "qty": 1
-        }
-      ]
-    }
-  ],
-  "next_id": {
-    "places": 6,
-    "restaurants": 4,
-    "menu_items": 7,
-    "orders": 5
-  }
+  "orders": []
 }

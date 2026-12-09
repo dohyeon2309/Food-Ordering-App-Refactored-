@@ -21,7 +21,7 @@ from datetime import datetime
 # ---------------------------------------------------------------- settings (variables)
 
 DATA_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "food_app.json")
-CURRENCY = "₱"
+CURRENCY = "PHP"
 DELIVERY_FEE = 49.00
 TAX_RATE = 0.12            # 12% tax
 ADMIN_PASSWORD = "admin123"
@@ -32,7 +32,7 @@ MAX_NAME_LENGTH = 30       # restaurants, places, food names, customer names
 MAX_ADDRESS_LENGTH = 100   # the full delivery address
 MAX_PRICE = 100000         # no menu item may cost more than this
 MAX_QUANTITY = 99          # most of one item allowed in a cart
-NAME_WIDTH = 24            # how wide a name column is when printed
+NAME_WIDTH = 22            # how wide a name column is when printed
 
 
 # ---------------------------------------------------------------- saving and loading data
@@ -237,7 +237,7 @@ def get_yes_no(prompt):
 # ---------------------------------------------------------------- finding and changing data
 
 def money(amount):
-    return f"{CURRENCY}{amount:,.2f}"
+    return f"{CURRENCY} {amount:,.2f}"
 
 
 def short(text, width):
@@ -481,20 +481,20 @@ def pick_from(names, empty_message):
 def show_menu_items(items):
     for i in range(len(items)):
         name = short(items[i]["name"], NAME_WIDTH)
-        print(f"  {i + 1}. {name:<{NAME_WIDTH}}{money(items[i]['price']):>10}")
+        print(f"  {i + 1}. {name:<{NAME_WIDTH}}{money(items[i]['price']):>14}")
 
 
 def show_bill(bill, lines):
     for line in lines:
         name = short(line["name"], NAME_WIDTH)
-        print(f"  {line['qty']} x {name:<{NAME_WIDTH}}{money(line['price'] * line['qty']):>10}")
+        print(f"  {line['qty']} x {name:<{NAME_WIDTH}}{money(line['price'] * line['qty']):>14}")
     if len(lines) > 0:
         print("  " + "-" * 40)
     tax_label = "Tax (" + str(round(TAX_RATE * 100)) + "%)"
-    print(f"  {'Subtotal':<30}{money(bill['subtotal']):>10}")
-    print(f"  {'Delivery':<30}{money(bill['delivery_fee']):>10}")
-    print(f"  {tax_label:<30}{money(bill['tax']):>10}")
-    print(f"  {'TOTAL':<30}{money(bill['total']):>10}")
+    print(f"  {'Subtotal':<28}{money(bill['subtotal']):>14}")
+    print(f"  {'Delivery':<28}{money(bill['delivery_fee']):>14}")
+    print(f"  {tax_label:<28}{money(bill['tax']):>14}")
+    print(f"  {'TOTAL':<28}{money(bill['total']):>14}")
 
 
 def show_receipt(order):
@@ -637,7 +637,7 @@ def view_orders(data):
     for order in orders:
         names.append(f"#{order['id']}  {short(order['customer'], 12):<12}  "
                      f"{short(order['restaurant'], 14):<14}"
-                     f"{money(order['total']):>12}  {order['created_at']}")
+                     f"{money(order['total']):>14}  {order['created_at']}")
     position = pick_from(names, "No orders yet.")
     if position != -1:
         show_receipt(orders[position])
