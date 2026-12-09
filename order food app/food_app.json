@@ -1,0 +1,127 @@
+{
+  "places": [
+    {
+      "id": 5,
+      "name": "Sico",
+      "kind": "Place",
+      "photo": null
+    }
+  ],
+  "restaurants": [
+    {
+      "id": 3,
+      "name": "Lucky Mags",
+      "place_id": 5,
+      "photo": null
+    }
+  ],
+  "menu_items": [
+    {
+      "id": 6,
+      "restaurant_id": 3,
+      "name": "Rebisco",
+      "price": 1.0,
+      "photo": null
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "customer": "Test",
+      "address": "Lipa, near City Center",
+      "restaurant": "Burger Barn",
+      "subtotal": 570.0,
+      "delivery_fee": 49.0,
+      "tax": 68.4,
+      "total": 687.4,
+      "created_at": "2026-12-07 20:25:31",
+      "items": [
+        {
+          "name": "Classic Burger",
+          "price": 120.0,
+          "qty": 3
+        },
+        {
+          "name": "Fries",
+          "price": 60.0,
+          "qty": 2
+        },
+        {
+          "name": "Iced Tea",
+          "price": 45.0,
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "customer": "skibidi",
+      "address": "asd, near City Center",
+      "restaurant": "Burger Barn",
+      "subtotal": 300.0,
+      "delivery_fee": 49.0,
+      "tax": 36.0,
+      "total": 385.0,
+      "created_at": "2026-12-08 00:19:45",
+      "items": [
+        {
+          "name": "Classic Burger",
+          "price": 120.0,
+          "qty": 1
+        },
+        {
+          "name": "Fries",
+          "price": 60.0,
+          "qty": 3
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "customer": "hyeon",
+      "address": "asdasd, near Clock Tower",
+      "restaurant": "Burger Barn",
+      "subtotal": 165.0,
+      "delivery_fee": 49.0,
+      "tax": 19.8,
+      "total": 233.8,
+      "created_at": "2026-12-08 00:20:36",
+      "items": [
+        {
+          "name": "Classic Burger",
+          "price": 120.0,
+          "qty": 1
+        },
+        {
+          "name": "Iced Tea",
+          "price": 45.0,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "customer": "alex",
+      "address": "sico sico, near Sico",
+      "restaurant": "Lucky Mags",
+      "subtotal": 1.0,
+      "delivery_fee": 49.0,
+      "tax": 0.12,
+      "total": 50.12,
+      "created_at": "2026-12-08 21:25:35",
+      "items": [
+        {
+          "name": "Rebisco",
+          "price": 1.0,
+          "qty": 1
+        }
+      ]
+    }
+  ],
+  "next_id": {
+    "places": 6,
+    "restaurants": 4,
+    "menu_items": 7,
+    "orders": 5
+  }
+}
